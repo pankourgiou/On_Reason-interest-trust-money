@@ -1,0 +1,2 @@
+print("rules make humans predictable and this can lead to trust. When we show interest on something/someone we give it time and money, good and rasonable use of time/money and trust can lead to wisdom.")
+#reason is not always what we say it is also what we do not say or our stasis..war is not a good consultant since unreasonable by default. logic is a-z need to make a living? be rational..need to construct smthing design rationally first.
